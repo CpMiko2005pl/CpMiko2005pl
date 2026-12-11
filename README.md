@@ -2,8 +2,11 @@
 
 <img src="./assets/banner.svg" alt="Mikołaj Staniaszek · CpMiko2005pl · niech nasza bajka trwa · szpont ai" width="100%"/>
 
-<br/>
+<h1>Mikołaj Staniaszek · CpMiko2005pl</h1>
 
+<b>Gry w Unity · aplikacje desktopowe w Electronie · Swift na Windows · AI w praktyce</b>
+
+<a href="https://cpmiko2005pl.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20STRONA-cpmiko2005pl.github.io-00f0ff?style=for-the-badge&labelColor=0b0716" alt="Strona: cpmiko2005pl.github.io"/></a>
 <img src="https://img.shields.io/badge/SZPONT-AI-ff2bd6?style=for-the-badge&labelColor=0b0716" alt="szpont ai"/>
 <img src="https://img.shields.io/badge/niech%20nasza%20bajka-trwa%20%E2%9C%A6-a855f7?style=for-the-badge&labelColor=0b0716" alt="niech nasza bajka trwa"/>
 <img src="https://img.shields.io/badge/Politechnika-Bia%C5%82ostocka-00f0ff?style=for-the-badge&labelColor=0b0716" alt="Politechnika Białostocka"/>
@@ -25,13 +28,27 @@
 
 ## 🧪 Projekty, które warto zobaczyć
 
-| | Projekt | Co to jest | Stack |
-|:-:|:--|:--|:--|
-| 🌀 | [**LabyrinthOfendless**](https://github.com/CpMiko2005pl/LabyrinthOfendless) | Survival horror o ucieczce z nieskończonego labiryntu | Unity · C# · procedural |
-| 🍏 | [**winswift-studio**](https://github.com/CpMiko2005pl/winswift-studio) | Swift i SwiftUI na Windows/Ubuntu: symulator iPhone'a, live preview, LSP, LLDB | Electron · Swift |
-| 🎬 | [**KadrPlayer**](https://github.com/CpMiko2005pl/KadrPlayer) | Odtwarzacz wideo z WebGL2, korektorem i napisami z Whispera | Electron · FFmpeg · Whisper |
-| 🎲 | [**javaprojekt**](https://github.com/CpMiko2005pl/javaprojekt) | Politechnika Monopoly: planszówka PB w 3D | Spring Boot · Three.js |
-| 🍿 | [**universal-video-sync-lerna**](https://github.com/CpMiko2005pl/universal-video-sync-lerna) | Wspólne oglądanie filmów ze znajomymi, zsynchronizowane | monorepo (Lerna) |
+| | Projekt | Co to jest | Stack | Więcej |
+|:-:|:--|:--|:--|:-:|
+| 🌀 | [**LabyrinthOfendless**](https://github.com/CpMiko2005pl/LabyrinthOfendless) | Survival horror o ucieczce z nieskończonego labiryntu | Unity · C# · procedural | [opis →](https://cpmiko2005pl.github.io/labyrinth-of-endless) |
+| 🍏 | [**winswift-studio**](https://github.com/CpMiko2005pl/winswift-studio) | Swift i SwiftUI na Windows/Ubuntu: symulator iPhone'a, live preview, LSP, LLDB | Electron · Swift | [opis →](https://cpmiko2005pl.github.io/winswift-studio) |
+| 🎬 | [**KadrPlayer**](https://github.com/CpMiko2005pl/KadrPlayer) | Odtwarzacz wideo z WebGL2, korektorem i napisami z Whispera | Electron · FFmpeg · Whisper | [opis →](https://cpmiko2005pl.github.io/kadr-player) |
+| 🎲 | [**javaprojekt**](https://github.com/CpMiko2005pl/javaprojekt) | Gra o Przetrwanie: satyryczna gra planszowa online na kampusie PB | Java 21 · Spring Boot | [opis →](https://cpmiko2005pl.github.io/gra-o-przetrwanie-politechnika) |
+| 🍿 | [**universal-video-sync-lerna**](https://github.com/CpMiko2005pl/universal-video-sync-lerna) | Wspólne oglądanie filmów ze znajomymi, zsynchronizowane | monorepo (Lerna) | [opis →](https://cpmiko2005pl.github.io/universal-video-sync) |
+
+## 🌐 Strona i podstrony
+
+- [**cpmiko2005pl.github.io**](https://cpmiko2005pl.github.io/): portfolio i wszystkie projekty
+- [Labyrinth of Endless: survival horror w Unity](https://cpmiko2005pl.github.io/labyrinth-of-endless)
+- [WinSwift Studio: Swift i SwiftUI na Windows](https://cpmiko2005pl.github.io/winswift-studio)
+- [Kadr Player: odtwarzacz wideo z napisami z Whispera](https://cpmiko2005pl.github.io/kadr-player)
+- [Gra o Przetrwanie: Politechnika Białostocka](https://cpmiko2005pl.github.io/gra-o-przetrwanie-politechnika)
+- [Universal Video Sync: wspólne oglądanie filmów](https://cpmiko2005pl.github.io/universal-video-sync)
+- [O mnie, szpont ai i „niech nasza bajka trwa”](https://cpmiko2005pl.github.io/o-mnie)
+
+## 🇬🇧 In English
+
+I am Mikołaj Staniaszek (CpMiko2005pl), a student at Białystok University of Technology. I build Unity games (survival horror, procedural mazes), Electron desktop apps (a video player with local Whisper subtitles, a Swift and SwiftUI IDE for Windows) and Java/Spring Boot projects.
 
 ## 🛠️ Arsenał
 
